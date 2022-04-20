@@ -1,11 +1,4 @@
 # Plain Text Triggers
-
-
-Example: "INITIATOR_trait==nudist"
-INITIATOR can always be replaced with RECIPIENT unless otherwise specified!
-== can also be replaced with !=.
-
-
 | Type              | Parameters - THESE ARE CAPS SENSITIVE!                                                                                                                                                                                                                                                                                                                                              | Description                                                                                                                                                        | Translate |
 |-------------------|-------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------|--------------------------------------------------------------------------------------------------------------------------------------------------------------------|-----------|
 | Relationships     | None<br>Bond<br>Sibling<br>Spouse<br>Lover<br>Fiance<br>HalfSibling<br>Parent<br>Child<br>Grandparent<br>Grandchild<br>Stepparent<br>Stepchild<br>ParentInLaw<br>ChildInLaw<br>ExSpouse<br>ExLover<br>NephewOrNiece<br>UncleOrAunt<br>Cousin<br>GreatGrandparent<br>GreatGrandchild<br>GranduncleOrGrandaunt<br>GrandnephewOrGrandniece<br>CousinOnceRemoved<br>SecondCousin<br>Kin | Is used to see the relationship to the other pawn.<br>Some of these are genderless, for example child.<br><br>Use "INITIATOR_relationship=="                       | No        |
