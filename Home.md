@@ -1,4 +1,4 @@
-# This page is all about plaintext checks.
+# Plain Text Triggers
 
 
 Example: "INITIATOR_trait==nudist"
