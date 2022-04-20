@@ -22,7 +22,7 @@ INITIATOR can always be replaced with RECIPIENT unless otherwise specified!.
 
 
 
-### Extra checks
+# Extra checks
 
 These checks are in for completeness/Rimworld provides them automatically. The obscure and probably unusable ones may be changed/edited/removed. If I do this I will make it very clear in patch notes.
 
