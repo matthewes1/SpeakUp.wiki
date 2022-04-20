@@ -2,7 +2,7 @@
 
 
 Example: "INITIATOR_trait==nudist"
-INITIATOR can always be replaced with RECIPIENT unless otherwise specified!.
+INITIATOR can always be replaced with RECIPIENT unless otherwise specified!
 == can also be replaced with !=.
 
 
